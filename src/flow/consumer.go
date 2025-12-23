@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"time"
 
-	"example.com/streaming_monitors/src/prom_metrics"
+	"example.com/streaming-metrics/src/prom_metrics"
 
 	"github.com/apache/pulsar-client-go/pulsar"
 	"github.com/sirupsen/logrus"

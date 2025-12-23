@@ -8,8 +8,8 @@ import (
 	"github.com/sirupsen/logrus"
 	"gopkg.in/yaml.v3"
 
-	"example.com/streaming_monitors/src/store"
-	"example.com/streaming_monitors/src/store/memory_store"
+	"example.com/streaming-metrics/src/store"
+	"example.com/streaming-metrics/src/store/memory_store"
 )
 
 type Metric struct {

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sync"
 
-	store_interface "example.com/streaming_monitors/src/store"
+	store_interface "example.com/streaming-metrics/src/store"
 
 	"github.com/cockroachdb/pebble"
 	"github.com/itchyny/gojq"

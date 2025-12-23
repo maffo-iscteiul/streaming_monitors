@@ -8,8 +8,8 @@ import (
 	pulsar_log "github.com/apache/pulsar-client-go/pulsar/log"
 	"github.com/sirupsen/logrus"
 
-	"example.com/streaming_monitors/src/flow"
-	"example.com/streaming_monitors/src/prom_metrics"
+	"example.com/streaming-metrics/src/flow"
+	"example.com/streaming-metrics/src/prom_metrics"
 )
 
 func logging(level string) {

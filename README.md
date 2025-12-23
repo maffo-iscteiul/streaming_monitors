@@ -1,6 +1,15 @@
-streaming monitors, a multistore configurable monitor that uses pulsar for streaming
+streaming metrics, a multistore configurable monitor that uses pulsar for streaming
 
 Can be used for alarm, reports, etc...
+
+### UPDATES
+
+go mod tidy
+go mod vendor
+
+### BUILD
+
+go build -o streaming-metrics -mod=vendor ./src/main
 
 ### Filter funcitons
 
